@@ -64,11 +64,11 @@ params:
     type: numeric
     default: 1.0
     min: 0.01
-    max: 5
+    max: 2
     step: 0.1
     help:
-      it: "Valori più alti = dati più diversi ma meno fedeli; più bassi = più vicini alla moda."
-      en: "Higher = more diverse but less faithful data; lower = closer to the mode."
+      it: "Valori più alti = dati più diversi ma meno fedeli; più bassi = più vicini alla moda. Massimo 2: oltre, molti valori numerici finirebbero schiacciati agli estremi."
+      en: "Higher = more diverse but less faithful data; lower = closer to the mode. Maximum 2: above it, many numerical values would be pushed to the extremes."
 
   - name: n_estimators
     label: {it: "Stimatori nell'ensemble", en: "Ensemble estimators"}
